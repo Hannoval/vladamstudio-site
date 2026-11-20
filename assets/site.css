@@ -1,0 +1,74 @@
+/* Vladam Studio site: the night look of Lumen Loop's start screen. No external requests (fonts are served from here). */
+@font-face {
+  font-family: "Fredoka";
+  src: url("Fredoka-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --night: #060914;
+  --night-2: #101830;
+  --panel: #141d36;
+  --line: #27324f;
+  --text: #e8e6df;
+  --muted: #a1a8bf;
+  --gold: #ffcf6e;
+  --display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--night); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--night), var(--night-2)) fixed;
+  color: var(--text);
+  font: 17px/1.6 var(--body);
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px max(20px, env(safe-area-inset-left)) 64px max(20px, env(safe-area-inset-right));
+}
+
+a { color: var(--gold); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+h1, h2 { font-family: var(--display); font-weight: 600; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.1rem; margin: 0 0 4px; color: var(--gold); }
+h2 { font-size: 1.25rem; margin: 32px 0 6px; }
+p { margin: 0 0 12px; max-width: 65ch; }
+
+.brand { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; text-decoration: none; }
+.brand img { width: 56px; height: 56px; border-radius: 13px; }
+.brand span { font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: var(--text); }
+
+.date { color: var(--muted); margin-bottom: 24px; }
+
+.summary {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin: 24px 0 8px;
+}
+.summary p { margin: 0; }
+
+.wordmark { width: min(100%, 520px); height: auto; display: block; margin: 8px 0 16px; }
+
+.games { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 16px; }
+.games li {
+  display: flex; gap: 16px; align-items: center;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px;
+}
+.games img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.games h2 { margin: 0 0 4px; }
+.games p { margin: 0; color: var(--muted); }
+
+footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
