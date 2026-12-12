@@ -3,30 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vladam Studio</title>
-<meta name="description" content="Vladam Studio makes calm puzzle games for phones. Our first game is Lumen Loop.">
+<title>Lumen Loop: a cozy circuit puzzle | Vladam Studio</title>
+<meta name="description" content="Turn the wires, power every lamp in its own colour and light up a hand-built 3D town. Lumen Loop: 440 levels in three worlds, free on Google Play.">
+<meta name="theme-color" content="#060914">
+<meta property="og:title" content="Lumen Loop: turn the wires, light up the town">
+<meta property="og:description" content="A cozy circuit puzzle. 440 levels, three worlds, free on Google Play.">
+<meta property="og:image" content="https://vladamstudio.com/assets/media/og.jpg">
+<meta property="og:type" content="website">
 <link rel="icon" href="assets/lumen-loop-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<main>
-  <h1>Vladam Studio</h1>
-  <p>We make calm puzzle games for phones.</p>
+<body class="home">
 
-  <ul class="games">
+<header class="topbar">
+  <a class="studio" href="./">Vladam Studio</a>
+  <nav aria-label="Sections">
+    <a href="#play">How it plays</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#studio">Studio</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="eyebrow">A cozy circuit puzzle</p>
+    <h1 id="hero-title"><img class="hero-wordmark" src="assets/media/wordmark.png" width="900" height="192" alt="Lumen Loop"></h1>
+    <p class="tagline">Turn the wires. Light up the town.</p>
+    <p class="lead">Rotate the tiles until every lamp gets power of its own colour. Each level you solve switches on one more light
+      in a hand-built 3D town, from a snowy Christmas village to a harbour at the blue hour and a desert where a flying saucer
+      waits to go home.</p>
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.vladamstudio.lumenloop">
+        <img src="assets/media/google-play-badge.png" width="646" height="250" alt="Get it on Google Play">
+      </a>
+      <ul class="facts">
+        <li><strong>Free</strong></li>
+        <li><strong>440</strong> levels</li>
+        <li><strong>3</strong> worlds</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="hero-phone">
+    <div class="halo" aria-hidden="true"></div>
+    <div class="phone">
+      <video src="assets/media/hero.mp4" poster="assets/media/hero-poster.jpg" width="540" height="960"
+             autoplay muted loop playsinline aria-label="A board being solved, then the lights coming on round the frozen lake"></video>
+    </div>
+  </div>
+</section>
+
+<section id="play" class="section" aria-labelledby="play-title">
+  <h2 id="play-title" class="section-title">How it plays</h2>
+  <ol class="steps">
     <li>
-      <img src="assets/lumen-loop-icon.png" alt="Lumen Loop icon">
+      <img src="assets/media/step-turn.jpg" width="720" height="860" loading="lazy" alt="A small board: one lamp lit, one still dark">
       <div>
-        <h2>Lumen Loop</h2>
-        <p>Turn the wires, light every lamp, and watch a snowy Christmas town come alive. Coming soon to Google Play.</p>
-        <p><a href="lumen-loop/privacy/">Privacy policy</a></p>
+        <span class="lamp lamp--yellow" aria-hidden="true"></span>
+        <h3>Turn the tiles</h3>
+        <p>Tap a tile to turn it. Join the wires from the lightning bolt to every lamp on the board.</p>
       </div>
     </li>
+    <li>
+      <img src="assets/media/step-colours.jpg" width="720" height="860" loading="lazy" alt="Red, green and yellow wires lit on one board">
+      <div>
+        <span class="lamp lamp--red" aria-hidden="true"></span>
+        <h3>Match the colours</h3>
+        <p>Red lamps want red power, green lamps green. Mix the two for yellow, but keep them apart: where two colours meet, the wire shorts out.</p>
+      </div>
+    </li>
+    <li>
+      <img src="assets/media/step-town.jpg" width="720" height="900" loading="lazy" alt="Three stars over the frozen lake as its lights come on">
+      <div>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+        <h3>Light up the town</h3>
+        <p>Every solved level switches on a lantern, a shop window or a string of lights in town. Every light you earn stays lit.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="worlds" class="section" aria-labelledby="worlds-title">
+  <h2 id="worlds-title" class="section-title">Three worlds to light</h2>
+  <div class="worlds">
+    <article class="world">
+      <img src="assets/media/world-snowglow.jpg" width="720" height="900" loading="lazy" alt="Skaters on a frozen lake ringed with lamps and fairy lights">
+      <div class="world-text">
+        <p class="world-count">240 levels</p>
+        <h3>Snowglow Village</h3>
+        <p>A Christmas village under fresh snow: skaters on the lake, a market tree, a sledding hill and an ice palace.</p>
+      </div>
+    </article>
+    <article class="world">
+      <img src="assets/media/world-lanternbay.jpg" width="720" height="900" loading="lazy" alt="A harbour piazza with a fountain, palms and café tables by the water">
+      <div class="world-text">
+        <p class="world-count">100 levels</p>
+        <h3>Lantern Bay</h3>
+        <p>A seaside town at the blue hour: rocking boats, a piazza fountain, a fort on the headland and a lighthouse.</p>
+      </div>
+    </article>
+    <article class="world">
+      <img src="assets/media/world-starfall.jpg" width="720" height="900" loading="lazy" alt="The crashed flying saucer in the desert, its lost engine ring glowing nearby">
+      <div class="world-text">
+        <p class="world-count">100 levels</p>
+        <h3>Starfall Mesa</h3>
+        <p>A flying saucer came down in the desert. Light the diner, the ranch and the drive-in, and help the crew get home.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="features-title">
+  <h2 id="features-title" class="section-title">Made to be calm</h2>
+  <ul class="features">
+    <li><h3>No timers</h3><p>Think as long as you like. Each level has a move limit, never a clock.</p></li>
+    <li><h3>Hints when you need them</h3><p>Stuck? A hint turns one tile into place and locks it there.</p></li>
+    <li><h3>New ideas as you go</h3><p>Switches, colour mixers, dark lamps, teleport pads and boards of every shape.</p></li>
+    <li><h3>Colour signs</h3><p>Turn on a shape for every colour if red and green are hard to tell apart.</p></li>
+    <li><h3>Its own music</h3><p>Carols in the snow, Italian songs by the sea, old country tunes in the desert.</p></li>
+    <li><h3>Built for phones</h3><p>One hand, short levels: a bus ride or a long winter evening.</p></li>
   </ul>
+</section>
 
-  <p>Contact: <a href="mailto:support@vladamstudio.com">support@vladamstudio.com</a></p>
+<section class="section" aria-labelledby="gallery-title">
+  <h2 id="gallery-title" class="section-title">Screenshots</h2>
+  <div class="gallery" tabindex="0" role="region" aria-label="Screenshots, scroll sideways">
+    <img src="assets/media/shot-w1-town-church.jpg" width="540" height="960" loading="lazy" alt="The church square of Snowglow Village at night">
+    <img src="assets/media/shot-w2-board-pier.jpg" width="540" height="960" loading="lazy" alt="A Lantern Bay board of majolica tiles">
+    <img src="assets/media/shot-w2-town-piazza.jpg" width="540" height="960" loading="lazy" alt="The piazza of Lantern Bay with its fountain">
+    <img src="assets/media/shot-w3-board.jpg" width="540" height="960" loading="lazy" alt="A Starfall Mesa board of sandstone tiles with teleport pads">
+    <img src="assets/media/shot-w2-board-beach.jpg" width="540" height="960" loading="lazy" alt="A shaped board in Lantern Bay">
+    <img src="assets/media/shot-w1-board-church.jpg" width="540" height="960" loading="lazy" alt="A Snowglow Village board with three colours">
+  </div>
+</section>
 
-  <footer>&copy; 2026 Vladam Studio</footer>
+<section class="final" aria-labelledby="final-title">
+  <h2 id="final-title">The town is waiting in the dark.</h2>
+  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.vladamstudio.lumenloop">
+    <img src="assets/media/google-play-badge.png" width="646" height="250" alt="Get it on Google Play">
+  </a>
+</section>
+
+<section id="studio" class="section studio-card" aria-labelledby="studio-title">
+  <h2 id="studio-title">Vladam Studio</h2>
+  <p>We make calm puzzle games for phones. Lumen Loop is our first.</p>
+  <p>Questions, ideas or a bug to report? Write to <a href="mailto:support@vladamstudio.com">support@vladamstudio.com</a>.</p>
+</section>
+
 </main>
+
+<footer class="site-footer">
+  <span>&copy; 2026 Vladam Studio</span>
+  <a href="lumen-loop/privacy/">Privacy policy</a>
+  <a href="mailto:support@vladamstudio.com">Contact</a>
+</footer>
+
+<script>
+  // Reduced motion: keep the still picture instead of the looping clip.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+  }
+</script>
 </body>
 </html>
